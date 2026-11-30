@@ -36,7 +36,7 @@ source_cached() {
         tmp=$(mktemp "${cache_file}.XXXXXX" 2>/dev/null) || tmp=$(mktemp -t "${cmd}" 2>/dev/null)
         old_umask=$(umask)
         umask 077
-        if ! "$cmd" "$@" >"$tmp"; then
+        if ! { "$cmd" "$@" | sed -E "s#[^ ]*/bin/$cmd --get-yargs#$cmd --get-yargs#"; } >"$tmp" || [ ! -s "$tmp" ]; then
             rm -f -- "$tmp"
             umask "$old_umask"
             return 1
