@@ -21,9 +21,9 @@ export PATH="$HOME/bin:$PATH"
 export PATH="$HOME/node_modules/.bin:$PATH"
 export PATH="$HOME/.pixi/bin:$PATH"
 export PATH="$HOME/.claude/local:$PATH"
-
-export PATH=/Users/wesley/.opencode/bin:$PATH
-export PATH="/Users/wesley/.kimi-code/bin:$PATH"
+export PATH="$HOME/.opencode/bin:$PATH"
+export PATH="$HOME/.kimi-code/bin:$PATH"
+export PATH="$HOME/.local/share/mise/shims:$PATH"
 
 export PYENV_ROOT="$HOME/.pyenv"
 PATH="$PYENV_ROOT/shims:$PYENV_ROOT/bin:$PATH"
@@ -91,6 +91,7 @@ venv_auto_activate
 add-zsh-hook chpwd venv_auto_switch
 
 eval "$(anylist init zsh)"
+eval "$(/Users/wesley/.local/bin/mise activate zsh)"
 
 alias vault='git --git-dir="$VAULT_ROOT"/.git --work-tree="$VAULT_ROOT"'
 alias ov='git --git-dir="$VAULT_ROOT"/.git --work-tree="$VAULT_ROOT"'
@@ -106,4 +107,3 @@ alias sp='shpool'
 
 # LC_NUMERIC=C printf "zshrc loaded in %.3f s\n" \
 #     "$(( EPOCHREALTIME - ZSHRC_START ))"
-

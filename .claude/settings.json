@@ -5,6 +5,8 @@
     "DISABLE_ERROR_REPORTING": "1",
     "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
     "DISABLE_TELEMETRY": "1",
+    "NODE_USE_ENV_PROXY": "1",
+    "NO_UPDATE_NOTIFIER": "1",
     "CREWAI_DISABLE_TELEMETRY": "1"
   },
   "includeCoAuthoredBy": false,
@@ -198,9 +200,7 @@
         "~/.cache/uv"
       ]
     },
-    "excludedCommands": [
-      "hrvst *"
-    ]
+    "excludedCommands": []
   },
   "alwaysThinkingEnabled": true,
   "promptSuggestionEnabled": false,
