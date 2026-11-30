@@ -158,7 +158,7 @@
       "Bash(op:*)",
       "Bash(rm -rf: :*)"
     ],
-    "defaultMode": "default",
+    "defaultMode": "auto",
     "additionalDirectories": [
       "~/vaults/caveau/projects"
     ]
