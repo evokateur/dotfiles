@@ -60,6 +60,7 @@ unset _computer_name
 set -o vi
 
 setopt nonomatch
+setopt interactive_comments
 
 PS1='%(?.%F{green}√.%F{red}?%?)%f %B%F{240}%1~%f%b $ '
 
