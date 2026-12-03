@@ -205,6 +205,5 @@
   "alwaysThinkingEnabled": true,
   "promptSuggestionEnabled": false,
   "autoUpdatesChannel": "stable",
-  "autoMemoryEnabled": false,
-  "skipAutoPermissionPrompt": true
+  "autoMemoryEnabled": false
 }
