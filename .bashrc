@@ -156,7 +156,7 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 source "$HOME/.config/shell/functions/wrappers.sh"
 source "$HOME/.config/shell/functions/claude-context.sh"
 source "$HOME/.config/shell/functions/dotfiles.sh"
-source "$HOME/.config/shell/functions/tar.sh"
+source "$HOME/.config/shell/functions/utils.sh"
 source "$HOME/.config/shell/functions/venv.sh"
 
 if [ "$(scutil --get ComputerName 2>/dev/null)" != "turnip" ]; then
