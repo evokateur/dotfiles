@@ -11,6 +11,14 @@ repotree() {
         return 1
         ;;
     esac
-    find . -mindepth 2 -maxdepth $((depth + 1)) -type d -name .git |
-        sed 's|/\.git$||' | sort | tree --fromfile . --noreport
+
+    local repos n=0
+    repos=$(find . -mindepth 2 -maxdepth $((depth + 1)) -type d -name .git | sed 's|/\.git$||' | sort)
+    [ -n "$repos" ] && n=$(($(printf '%s\n' "$repos" | wc -l)))
+
+    printf '%s\n' "$repos" | tree --fromfile . --noreport
+
+    local word=repositories
+    [ "$n" -eq 1 ] && word=repository
+    echo "$n $word within a depth of $depth" >&2
 }
