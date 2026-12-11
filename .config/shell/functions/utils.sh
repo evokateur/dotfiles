@@ -13,10 +13,12 @@ repotree() {
     esac
 
     local repos n=0
-    repos=$(find . -mindepth 2 -maxdepth $((depth + 1)) -type d -name .git | sed 's|/\.git$||' | sort)
+
+    repos=$(find . -mindepth 2 -maxdepth $((depth + 1)) -type d -name .git |
+        sed -e 's|^\./||' -e 's|/\.git$||' | sort)
     [ -n "$repos" ] && n=$(($(printf '%s\n' "$repos" | wc -l)))
 
-    printf '%s\n' "$repos" | tree --fromfile . --noreport
+    printf '%s\n' "$repos" | tree -a --fromfile . --noreport
 
     local word="working directories"
     [ "$n" -eq 1 ] && word="working directory"
