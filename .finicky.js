@@ -1,5 +1,5 @@
 export default {
-  defaultBrowser: "Vivaldi Shim",
+  defaultBrowser: "Firefox",
   handlers: [
     {
       match: /youtube\.com/,
