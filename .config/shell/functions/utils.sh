@@ -1,3 +1,21 @@
+dotfiles() {
+    if [[ "$1" == "add" ]]; then
+        case "$2" in
+        .)
+            echo "That would add every untracked file in ${PWD}! D:"
+            echo "You probably meant: 'dotfiles add -u'"
+            return 1
+            ;;
+        -A | --all)
+            echo "That would add every untracked file in ${HOME}! D:"
+            echo "You probably meant: 'dotfiles add -u'"
+            return 1
+            ;;
+        esac
+    fi
+    /usr/bin/git --git-dir="$HOME"/.dotfiles/ --work-tree="$HOME" "$@"
+}
+
 tarpy() {
     tar zcvf "$1" --exclude='__pycache__' --exclude='*.pyc' --exclude='*.pyo' --exclude='.git' --exclude='.ipynb_checkpoints' "$2"
 }
@@ -23,4 +41,8 @@ repotree() {
     local word="working directories"
     [ "$n" -eq 1 ] && word="working directory"
     echo "$n $word found within a depth of $depth" >&2
+}
+
+tmux-attach() {
+    tmux new-session -A -s "$@"
 }

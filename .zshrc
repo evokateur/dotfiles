@@ -74,15 +74,13 @@ else
 fi
 autoload -U add-zsh-hook
 
+source "$HOME/.config/shell/functions/utils.sh"
 source "$HOME/.config/shell/functions/wrappers.sh"
 source "$HOME/.config/shell/functions/darwin-wrappers.sh"
 source "$HOME/.config/shell/functions/nvim-wrapper.sh"
 source "$HOME/.config/shell/functions/claude-context.sh"
-source "$HOME/.config/shell/functions/dotfiles.sh"
 source "$HOME/.config/shell/functions/completions.sh"
-source "$HOME/.config/shell/functions/utils.sh"
 source "$HOME/.config/shell/functions/venv.sh"
-
 
 if [ -f "$HOME/.local/bin/env" ]; then
     . "$HOME/.local/bin/env"
@@ -106,6 +104,7 @@ alias dm='dark-mode'
 alias tmux='tmux -u'
 alias caveau='cd ~/vaults/caveau;caveau'
 alias sp='shpool'
+alias tma='tmux-attach'
 
 # LC_NUMERIC=C printf "zshrc loaded in %.3f s\n" \
 #     "$(( EPOCHREALTIME - ZSHRC_START ))"
