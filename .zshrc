@@ -104,6 +104,7 @@ alias dm='dark-mode'
 alias tmux='tmux -u'
 alias caveau='cd ~/vaults/caveau;caveau'
 alias sp='shpool'
+alias tm='tmux'
 alias tma='tmux-attach'
 
 # LC_NUMERIC=C printf "zshrc loaded in %.3f s\n" \
