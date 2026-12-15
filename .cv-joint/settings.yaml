@@ -27,9 +27,13 @@ crews:
   cv_optimization:
     agents:
       cv_strategist:
-        model: "claude-sonnet-4-5"
+        model: "anthropic/claude-sonnet-5-5"
+        temperature: null
+        max_tokens: 16000
       cv_rewriter:
-        model: "claude-sonnet-4-5"
+        model: "anthropic/claude-sonnet-5-5"
+        temperature: null
+        max_tokens: 16000
 repositories:
   filesystem:
     data_dir: "~/vaults/caveau/areas/job-search/cv-joint"
