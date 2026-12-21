@@ -38,8 +38,8 @@ repotree() {
 
     printf '%s\n' "$repos" | tree -a --fromfile . --noreport
 
-    local word="working directories"
-    [ "$n" -eq 1 ] && word="working directory"
+    local word="git working directories"
+    [ "$n" -eq 1 ] && word="git working directory"
     echo "$n $word found within a depth of $depth" >&2
 }
 
