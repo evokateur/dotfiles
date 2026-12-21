@@ -40,7 +40,7 @@ repotree() {
 
     local word="git working directories"
     [ "$n" -eq 1 ] && word="git working directory"
-    echo "$n $word found within a depth of $depth" >&2
+    echo "$n $word within a depth of $depth" >&2
 }
 
 tmux-attach() {
