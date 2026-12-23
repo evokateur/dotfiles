@@ -104,6 +104,7 @@ alias dm='dark-mode'
 alias tmux='tmux -u'
 alias caveau='cd ~/vaults/caveau;caveau'
 alias sp='shpool'
+alias spa='shpool attach'
 alias tm='tmux'
 alias tma='tmux-attach'
 
