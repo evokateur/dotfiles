@@ -164,7 +164,6 @@
       "~/vaults/caveau/projects"
     ]
   },
-  "model": "opus",
   "enabledMcpjsonServers": [
     "brave-search"
   ],
