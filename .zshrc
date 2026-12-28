@@ -105,8 +105,8 @@ alias tmux='tmux -u'
 alias caveau='cd ~/vaults/caveau;caveau'
 alias sp='shpool'
 alias spa='shpool attach'
-alias tm='tmux'
-alias tma='tmux-attach'
+alias tm='tmux -u'
+alias tma='tmux -u new-session -A -s'
 
 # LC_NUMERIC=C printf "zshrc loaded in %.3f s\n" \
 #     "$(( EPOCHREALTIME - ZSHRC_START ))"
