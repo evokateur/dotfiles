@@ -203,6 +203,11 @@
     "excludedCommands": []
   },
   "alwaysThinkingEnabled": true,
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    }
+  },
   "promptSuggestionEnabled": false,
   "autoUpdatesChannel": "stable",
   "autoMemoryEnabled": false,
